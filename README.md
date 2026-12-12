@@ -84,7 +84,7 @@ All models reach high accuracy, but **macro F1 shows that a few small, visually 
 .
 ├── README.md
 ├── requirements.txt
-├── report.pdf                  # Full exam report
+├── report.pdf                  # Report
 ├── images/                     # Figures used in this README
 ├── UNSW_NB15/
 │   └── unsw-nb15.ipynb         # Q1 – regression-based anomaly detection
